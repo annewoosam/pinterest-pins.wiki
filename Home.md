@@ -35,58 +35,58 @@ Here are some key Pinterest Audience Insights as of October 27, 2020:
 |Device|	iPhone|	34|
 |Device| iPad  | 5|
 
-Device	Android Mobile	33
-Device	Android Tablet	<5
-Device	Mobile Web	24
-Device	Web	26
-Device - Category	Mobile	91
-Device - Category	Tablet	<9
-Device - Category	Desktop	26
-Top Metro	Los Angeles 	6
-Top Metro	New York 	6
-Top Metro	Dallas-Ft. Worth	4
-Top Metro	Chicago	4
-Top Metro	Atlanta	3
-Top Metro	Houston	3
-Top Metro	San Francisco - Oakland - San Jose	3
-Top Metro	Philadelphia	2
-Top Metro - Region	South	10
-Top Metro - Region	West	9
-Top Metro - Region	East	8
-Top Metro - Region	Midwest	4
-Gender	Male 	25
-Gender	Female	69
-Gender	Customor unspecified	6
-Age	18-24	31
-Age	25-34	26
-Age	35-44	17
-Age	45-54	13
-Age	55-64	8
-Age	65+	5
-Catgeories & Interests	home decor	69
-Catgeories & Interests	education	63
-Catgeories & Interests	entertainment	62
-Catgeories & Interests	diy and crafts	62
-Categories & Interests	art	56
-Categories & Interests	women's fashion	47
-Categories & Interests	food and drinks	44
-Categories & Interests	beauty	41
-Categories & Interests	gardening	31
-Categories & Interests	event planning 	29
-Categories & Interests	health	28
-Categories & Interests	travel	27
-Categories & Interests	sport	26
-Categories & Interests	design	23
-Categories & Interests	quotes	23
-Categories & Interests	wedding	21
-Categories & Interests	electronics	20
-Categories & Interests	parenting	19
-Categories & Interests	animals	14
-Categories & Interests	architecture	11
-Categories & Interests	vehicles	7
-Categories & Interests	men's fashion	7
-Categories & Interests	finance	<1%
-Categories & Interests	children's fashion	<1%
+|Device|Android Mobile|33|
+|Device|Android Tablet|	<5|
+|Device|	Mobile Web|	24|
+|Device	|Web	|26|
+|Device - Category|	Mobile|	91|
+|Device - Category|	Tablet|	<9|
+|Device - Category|	Desktop|	26|
+|Top Metro|	Los Angeles| 	6|
+|Top Metro|	New York |	6|
+|Top Metro|	Dallas-Ft. Worth|	4|
+|Top Metro|	Chicago|	4|
+|Top Metro|	Atlanta|	3|
+|Top Metro	|Houston|	3|
+|Top Metro|	San Francisco - Oakland - San Jose|	3|
+|Top Metro	|Philadelphia|	2|
+|Top Metro - Region|	South|	10|
+|Top Metro - Region|	West|	9|
+|Top Metro - Region|	East	|8|
+|Top Metro - Region|	Midwest	|4|
+|Gender	|Male| 	25|
+|Gender|	Female	|69|
+|Gender	|Customer |unspecified|	6|
+|Age	|18-24	|31|
+|Age|	25-34|	26|
+|Age|	35-44	|17|
+|Age	|45-54|	13|
+|Age|	55-64|	8|
+|Age|	65+|	5|
+|Categories & Interests|	home decor|	69|
+|Categories & Interests	|education	|63|
+|Categories & Interests|	entertainment|	62|
+|Categories & Interests|	diy and crafts	|62|
+|Categories & Interests|	art|	56|
+|Categories & Interests|	women's fashion	|47|
+|Categories & Interests|	food and drinks|	44|
+|Categories & Interests|	beauty	|41|
+|Categories & Interests	|gardening	|31|
+|Categories & Interests|	event planning |	29|
+|Categories & Interests|	health|	28|
+|Categories & Interests	|travel	|27|
+|Categories & Interests|	sport	|26|
+|Categories & Interests|	design	|23|
+|Categories & Interests|	quotes|	23|
+|Categories & Interests|	wedding|	21|
+|Categories & Interests	|electronics|20|
+|Categories & Interests	|parenting|	19|
+|Categories & Interests	|animals	|14|
+|Categories & Interests|	architecture|	11|
+|Categories & Interests	|vehicles|	7|
+|Categories & Interests	|men's fashion|	7|
+|Categories & Interests|	finance	|<1%|
+|Categories & Interests|	children's fashion|	<1%|
 		
 Sourced/recategorized from: https://analytics.pinterest.com/audience-insights/?tab=pinterest&audience_1=pinterest___impression_plus_engagement		
 
