@@ -26,7 +26,9 @@ Compared to the first YouTube iteration my development process is simpler and I 
 ```
 Then provide username, enter, provide password, enter, edit templates, test graphs, commit new files.
 
-Here is the link for the Goggle Chrome extension:
+At the end though, the display should be images within a category with the number of times pinned.
+
+Here is the link for the Google Chrome extension:
 https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en
 
 Here are some key Pinterest Audience Insights as of October 27, 2020:
