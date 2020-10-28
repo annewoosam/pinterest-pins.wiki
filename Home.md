@@ -30,8 +30,8 @@ Here is the link for the Goggle Chrome extension:
 https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en
 
 Here are some key Pinterest Audience Insights as of October 27, 2020:
-Device	iPhone	34
-Device	iPad	5
+Device|	iPhone|	34
+Device| iPad  | 5
 Device	Android Mobile	33
 Device	Android Tablet	<5
 Device	Mobile Web	24
