@@ -30,8 +30,11 @@ Here is the link for the Goggle Chrome extension:
 https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en
 
 Here are some key Pinterest Audience Insights as of October 27, 2020:
-Device|	iPhone|	34
-Device| iPad  | 5
+|Category|Subcategory|%|
+|------|-------|-----|
+|Device|	iPhone|	34|
+|Device| iPad  | 5|
+
 Device	Android Mobile	33
 Device	Android Tablet	<5
 Device	Mobile Web	24
@@ -64,26 +67,26 @@ Catgeories & Interests	home decor	69
 Catgeories & Interests	education	63
 Catgeories & Interests	entertainment	62
 Catgeories & Interests	diy and crafts	62
-Catgeories & Interests	art	56
-Catgeories & Interests	women's fashion	47
-Catgeories & Interests	food and drinks	44
-Catgeories & Interests	beauty	41
-Catgeories & Interests	gardening	31
-Catgeories & Interests	event planning 	29
-Catgeories & Interests	health	28
-Catgeories & Interests	travel	27
-Catgeories & Interests	sport	26
-Catgeories & Interests	design	23
-Catgeories & Interests	quotes	23
-Catgeories & Interests	wedding	21
-Catgeories & Interests	electronics	20
-Catgeories & Interests	parenting	19
-Catgeories & Interests	animals	14
-Catgeories & Interests	architecture	11
-Catgeories & Interests	vehicles	7
-Catgeories & Interests	men's fashion	7
-Catgeories & Interests	finance	<1%
-Catgeories & Interests	children's fashion	<1%
+Categories & Interests	art	56
+Categories & Interests	women's fashion	47
+Categories & Interests	food and drinks	44
+Categories & Interests	beauty	41
+Categories & Interests	gardening	31
+Categories & Interests	event planning 	29
+Categories & Interests	health	28
+Categories & Interests	travel	27
+Categories & Interests	sport	26
+Categories & Interests	design	23
+Categories & Interests	quotes	23
+Categories & Interests	wedding	21
+Categories & Interests	electronics	20
+Categories & Interests	parenting	19
+Categories & Interests	animals	14
+Categories & Interests	architecture	11
+Categories & Interests	vehicles	7
+Categories & Interests	men's fashion	7
+Categories & Interests	finance	<1%
+Categories & Interests	children's fashion	<1%
 		
 Sourced/recategorized from: https://analytics.pinterest.com/audience-insights/?tab=pinterest&audience_1=pinterest___impression_plus_engagement		
 
