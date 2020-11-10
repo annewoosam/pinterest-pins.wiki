@@ -4,7 +4,7 @@ A repository for analyzing items pinned by fans.
 
 Pinterest offers a way to research items based on visuals. You can use an extension on a browser to convert almost any image or article to a pin and save it to a board. Interested users then drill down to learn more on a topic, from simple images to quick overviews to detailed how-to-instructions. Words and images are combined this way. Pinterest sends e-mails when an item is pinned, noting what board the pin was on and providing an image.
 
-The model we will use to report on these email insights:
+The model we will use to report on these email insights is:
 
 ```sh
 pin_id,	channel_name, board_name, email_date, image_url, image_name
