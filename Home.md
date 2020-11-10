@@ -7,7 +7,7 @@ Pinterest offers a way to research items based on visuals. You can use an extens
 The model we will use to report on these email insights:
 
 ```sh
-pin_id,	channel_name,	board_name,	email_date,	image_url, image_name
+pin_id,	channel_name, board_name, email_date, image_url, image_name
 ```
 To streamline here, building on the YouTube streamlining experience I will now use the templates I created and simple copy them to the Pinterest folder, edit them and build the json file to seed the data using the CloudHQ email extension to parse the emails. Note that CloudHQ is freemium and there could be other, cheaper or better alternatives.
 
